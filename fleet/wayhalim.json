@@ -1,7 +1,7 @@
 {
   "pc_name": "wayhalim",
   "bot_version": "1.0.99",
-  "last_online": "17/12/2026, 21.54.47",
+  "last_online": "17/12/2026, 21.57.21",
   "last_updated": "4/10/2026, 07.56.59",
   "registered_users": [
     {
@@ -85,6 +85,13 @@
       "id": "7344651434",
       "nama": "MULP",
       "full_name": "App Sheet",
+      "username": "-",
+      "disabled": false
+    },
+    {
+      "id": "5632467575",
+      "nama": "wanson",
+      "full_name": "W J",
       "username": "-",
       "disabled": false
     }
